@@ -22,4 +22,4 @@ brew upgrade --cask anoblescm/tap/lowerdeck
 brew uninstall --cask lowerdeck
 ```
 
-Security and local verification commands: https://lowerdeck.app/security/
+Privacy and FAQ: https://lowerdeck.app/#faq
