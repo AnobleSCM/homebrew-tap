@@ -1,6 +1,6 @@
 # LowerDeck Homebrew Tap
 
-Official Homebrew tap for [LowerDeck](https://lowerdeck.app/), a private native macOS clipboard manager with Pinboards that reads text in screenshots with Apple's Vision framework on your Mac.
+Official Homebrew tap for [LowerDeck](https://lowerdeck.app/), a native macOS clipboard manager with Pinboards that reads text in screenshots with Apple's Vision framework on your Mac.
 
 ## Install
 
