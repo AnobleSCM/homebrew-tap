@@ -4,7 +4,7 @@ cask "lowerdeck" do
 
   url "https://lowerdeck.app/downloads/LowerDeck-#{version}.dmg"
   name "LowerDeck"
-  desc "Local clipboard manager with Pinboards and offline OCR"
+  desc "Clipboard history with Pinboards and screenshot text search"
   homepage "https://lowerdeck.app/"
 
   livecheck do
