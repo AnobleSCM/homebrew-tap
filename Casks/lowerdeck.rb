@@ -1,6 +1,6 @@
 cask "lowerdeck" do
-  version "1.8.3"
-  sha256 "49eb68369912b1f8a0f31bc3fbb9b2c6627563c3da01d7a344f7bc9b421f1c67"
+  version "1.8.4"
+  sha256 "17a693e5053abd1edb68bad454562bbc4a8182cf72686443b747f57c6afc849a"
 
   url "https://lowerdeck.app/downloads/LowerDeck-#{version}.dmg"
   name "LowerDeck"
