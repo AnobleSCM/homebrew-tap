@@ -5,8 +5,8 @@ cask "lowerdeck" do
   end
   on_tahoe :or_newer do
     on_arm do
-      version "2.0.0"
-      sha256 "964bd39dea2fd83ecea184c401b50884a75914a1da8a7c55635546391e1c2ef6"
+      version "2.0.1"
+      sha256 "10d9c14c0c158d61878717d5a6c55338c771f255c200570ec69cf45a5d159823"
     end
     on_intel do
       version "1.8.4"
